@@ -118,6 +118,8 @@ In a terminal inside the project folder:
 & "path\to\Python311\python.exe" -m src.belt_position.main `
   --test-id TEST_ID `
   --data-path "PATH_TO_PARENT_FOLDER_CONTAINING_TESTS"
+  --start-time 0.0 `
+  --end-time 0.125 `
 ```
 
 #### Required Arguments
@@ -126,6 +128,8 @@ In a terminal inside the project folder:
 | --------------- | ---------------------------------------------- |
 | `--test-id`   | Name of the test folder containing input files |
 | `--data-path` | Root directory containing test folder          |
+| --start-time              | Start time (seconds) for processing window (include time zero frame)                                               |
+| --end-time                          | End time (seconds) for processing window (include the loading phase)                                               |
 
 ### Advanced usage
 
@@ -146,9 +150,7 @@ In a terminal inside the project folder:
 
 | Argument                 | Default | Description                                                          |
 | ------------------------ | ------- | -------------------------------------------------------------------- |
-| `--start-time`         | 0.00    | Start time (seconds) for processing window (include time zero frame) |
-| `--end-time`           | 0.0     | End time (seconds) for processing window (include the loading phase) |
-| `--pressure-threshold` | 20      | Minimum pressure value to consider a sensel valid                    |
+| --pressure-threshold` | 20      | Minimum pressure value to consider a sensel valid                    |
 | `--pressure-unit`      | kPa     | Unit of pressure threshold (`kPa` or `bar`)                      |
 | `--minimum-points`     | 5       | Minimum number of points required to define a belt edge              |
 | `--speckle-diff`       | 500     | Maximum allowable pressure difference for speckle removal            |

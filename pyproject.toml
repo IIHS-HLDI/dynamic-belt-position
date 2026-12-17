@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dynamic-belt-position"
-version = "0.1.0"
+version = "0.1.1"
 description = "Dynamic belt position calculation pipeline"
 readme = "README.md"
 authors = [

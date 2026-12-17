@@ -24,7 +24,7 @@ FRAME_RATE = 3300.0                       # Pressure Sensor Frame rate (Hz), use
 PRESSURE_THRESHOLD = 20                   # Threshold to consider frame cell pressure valid
 PRESSURE_UNIT = 'kPa'                     # Pressure unit 
 START_TIME = 0.0                          # Start time 
-END_TIME = 0.125                          # End time 
+END_TIME = 0.0                            # End time 
 TIME_PRECISION = 4                        # Decimal places for time rounding   
                   
 # ------------------------------------------ 
